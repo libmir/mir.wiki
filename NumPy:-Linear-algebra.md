@@ -1,6 +1,8 @@
 Linear algebra (numpy.linalg)
 =============================
 
+https://docs.scipy.org/doc/numpy/reference/routines.linalg.html
+
 Matrix and vector products
 --------------------------
 
