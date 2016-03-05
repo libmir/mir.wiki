@@ -1,3 +1,5 @@
+https://docs.scipy.org/doc/numpy/reference/routines.financial.html
+
 Simple financial functions
 --------------------------
 
