@@ -1,6 +1,8 @@
 Indexing
 ========
 
+https://docs.scipy.org/doc/numpy/reference/routines.indexing.html
+
 Generating index arrays
 -----------------------
 
