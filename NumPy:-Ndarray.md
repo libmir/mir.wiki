@@ -53,7 +53,7 @@ Shape manipulation
 For reshape, resize, and transpose, the single tuple argument may be replaced with n integers which will be interpreted as an n-tuple.
 
 - [x] ndarray.reshape(shape[, order])	Returns an array containing the same data with a new shape.
-`array.sliced`
+`save.sliced`
 - [x] ndarray.resize(new_shape[, refcheck])	Change shape and size of array in-place.
 `reshape`
 - [x] ndarray.transpose(*axes)	Returns a view of the array with axes transposed.
