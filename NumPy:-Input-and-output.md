@@ -1,6 +1,8 @@
 Input and output
 ================
 
+https://docs.scipy.org/doc/numpy/reference/routines.io.html
+
 Numpy binary files (NPY, NPZ)
 -----------------------------
 
