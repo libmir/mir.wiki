@@ -14,6 +14,7 @@ It should help users coming from NumPy and showing contributors possible areas o
  - [Input and Output](https://github.com/DlangScience/mir/wiki/NumPy:-Input-and-output)
  - [Linear algebra](https://github.com/DlangScience/mir/wiki/NumPy:-Linear-algebra)
  - [Masked array operations](https://github.com/DlangScience/mir/wiki/NumPy:-Masked-array-operations)
+ - [Ndarray](https://github.com/DlangScience/mir/wiki/NumPy:-Ndarray)
  - [Polynomials](https://github.com/DlangScience/mir/wiki/NumPy:-Polynomials)
  - [Random sampling](https://github.com/DlangScience/mir/wiki/NumPy:-Random-sampling)
  - [Set routines](https://github.com/DlangScience/mir/wiki/NumPy:-Set-routines)
