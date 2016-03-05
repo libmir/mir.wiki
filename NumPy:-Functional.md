@@ -1,6 +1,8 @@
 Functional
 ==========
 
+https://docs.scipy.org/doc/numpy/reference/routines.functional.html
+
 - [ ] apply_along_axis(func1d, axis, arr, *args, ...)	Apply a function to 1-D slices along the given axis.
 - [ ] apply_over_axes(func, a, axes)	Apply a function repeatedly over multiple axes.
 - [ ] vectorize(pyfunc[, otypes, doc, excluded, cache])	Generalized function class.
