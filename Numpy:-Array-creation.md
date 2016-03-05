@@ -38,6 +38,7 @@ Numerical ranges
 ----------------
 
 - [x] arange([start,] stop[, step,][, dtype])	Return evenly spaced values within a given interval.
+`iota`
 - [ ] linspace(start, stop[, num, endpoint, ...])	Return evenly spaced numbers over a specified interval.
 - [ ] logspace(start, stop[, num, endpoint, base, ...])	Return numbers spaced evenly on a log scale.
 - [ ] meshgrid(*xi, **kwargs)	Return coordinate matrices from coordinate vectors.
