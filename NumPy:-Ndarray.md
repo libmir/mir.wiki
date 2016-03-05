@@ -9,9 +9,10 @@ Memory layout
 The following attributes contain information about the memory layout of the array:
 
 - [ ] ndarray.flags	Information about the memory layout of the array.
-- [ ] ndarray.shape	Tuple of array dimensions.
+- [x] ndarray.shape	Tuple of array dimensions. `shape`
 - [ ] ndarray.strides	Tuple of bytes to step in each dimension when traversing an array.
-- [ ] ndarray.ndim	Number of array dimensions.
+- [x] ndarray.ndim	Number of array dimensions.
+`N`
 - [ ] ndarray.data	Python buffer object pointing to the start of the array’s data.
 - [ ] ndarray.size	Number of elements in the array.
 - [ ] ndarray.itemsize	Length of one array element in bytes.
@@ -51,12 +52,18 @@ Shape manipulation
 
 For reshape, resize, and transpose, the single tuple argument may be replaced with n integers which will be interpreted as an n-tuple.
 
-- [ ] ndarray.reshape(shape[, order])	Returns an array containing the same data with a new shape.
-- [ ] ndarray.resize(new_shape[, refcheck])	Change shape and size of array in-place.
-- [ ] ndarray.transpose(*axes)	Returns a view of the array with axes transposed.
-- [ ] ndarray.swapaxes(axis1, axis2)	Return a view of the array with axis1 and axis2 interchanged.
-- [ ] ndarray.flatten([order])	Return a copy of the array collapsed into one dimension.
-- [ ] ndarray.ravel([order])	Return a flattened array.
+- [x] ndarray.reshape(shape[, order])	Returns an array containing the same data with a new shape.
+`array.sliced`
+- [x] ndarray.resize(new_shape[, refcheck])	Change shape and size of array in-place.
+`reshape`
+- [x] ndarray.transpose(*axes)	Returns a view of the array with axes transposed.
+`transposed`
+- [x] ndarray.swapaxes(axis1, axis2)	Return a view of the array with axis1 and axis2 interchanged.
+`swapped`
+- [x] ndarray.flatten([order])	Return a copy of the array collapsed into one dimension.
+`byElement`
+- [x] ndarray.ravel([order])	Return a flattened array.
+`everted`
 - [ ] ndarray.squeeze([axis])	Remove single-dimensional entries from the shape of a.
 
 Item selection and manipulation
