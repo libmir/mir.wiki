@@ -1,7 +1,8 @@
 Comparison with NumPy
 =====================
 
-This is a aim to show what functionalities of NumPy are provided and how they can be accessed. Please update.
+This is a aim to show what functionalities of NumPy are provided and how they can be accessed.
+It should help users coming from NumPy and showing contributors possible areas of contribution.
 
  - [Array creation](https://github.com/DlangScience/mir/wiki/NumPy:-Array-creation)
  - [Array manipulation](https://github.com/DlangScience/mir/wiki/NumPy:-Array-manipulation-routines)
