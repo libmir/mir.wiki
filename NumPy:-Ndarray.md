@@ -14,7 +14,8 @@ The following attributes contain information about the memory layout of the arra
 - [x] ndarray.ndim	Number of array dimensions.
 `N`
 - [ ] ndarray.data	Python buffer object pointing to the start of the array’s data.
-- [ ] ndarray.size	Number of elements in the array.
+- [x] ndarray.size	Number of elements in the array.
+`elementsCount`
 - [ ] ndarray.itemsize	Length of one array element in bytes.
 - [ ] ndarray.nbytes	Total bytes consumed by the elements of the array.
 - [ ] ndarray.base	Base object if memory is from some other object.
