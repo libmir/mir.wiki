@@ -5,16 +5,15 @@ https://docs.scipy.org/doc/numpy/reference/routines.sort.html
 
 Sorting
 -------
-All sorting algorithms can be performed using `std.algorithm.sorting`.
 
-- [x] sort(a[, axis, kind, order])	Return a sorted copy of an array.
-- [x] lexsort(keys[, axis])	Perform an indirect sort using a sequence of keys.
-- [x] argsort(a[, axis, kind, order])	Returns the indices that would sort an array.
-- [x] ndarray.sort([axis, kind, order])	Sort an array, in-place.
-- [x] msort(a)	Return a copy of an array sorted along the first axis.
-- [x] sort_complex(a)	Sort a complex array using the real part first, then the imaginary part.
-- [x] partition(a, kth[, axis, kind, order])	Return a partitioned copy of an array.
-- [x] argpartition(a, kth[, axis, kind, order])	Perform an indirect partition along the given axis using the algorithm specified by the kind keyword.
+- [ ] sort(a[, axis, kind, order])	Return a sorted copy of an array.
+- [ ] lexsort(keys[, axis])	Perform an indirect sort using a sequence of keys.
+- [ ] argsort(a[, axis, kind, order])	Returns the indices that would sort an array.
+- [ ] ndarray.sort([axis, kind, order])	Sort an array, in-place.
+- [ ] msort(a)	Return a copy of an array sorted along the first axis.
+- [ ] sort_complex(a)	Sort a complex array using the real part first, then the imaginary part.
+- [ ] partition(a, kth[, axis, kind, order])	Return a partitioned copy of an array.
+- [ ] argpartition(a, kth[, axis, kind, order])	Perform an indirect partition along the given axis using the algorithm specified by the kind keyword.
 
 Searching
 ---------
