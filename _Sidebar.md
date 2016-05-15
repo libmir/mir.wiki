@@ -1,1 +1,0 @@
-For questions & help ping us on [Gitter](https://gitter.im/libmir/public)
