@@ -1,0 +1,1 @@
+[Documentation](http://docs.mir.dlang.io) || [Ping us for questions](https://gitter.im/libmir/public) || [Open an issue](https://github.com/libmir/mir/issues/new)
