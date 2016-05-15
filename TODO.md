@@ -3,7 +3,6 @@
   - Improve documentation.
   - Add Multidimensional concatenation utilites. (@9il)
   - Add `allStrided` function. (9il)
-  - `ndslice.allocation` a module for creating in-memory slices, which should be integrated with `std.experemental.allocator`. (@9il)
   - Add `toHash` function based on [upcoming murmurhash3 implementation](https://github.com/D-Programming-Language/phobos/pull/3916).
   - Add various format specifications based in [std.format](http://dlang.org/phobos/std_format.html#.FormatSpec).
 2. `fft` a pacakge for multidimensional Fast Fourier transform.
