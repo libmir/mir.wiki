@@ -22,7 +22,7 @@ Math functions
 
 - no `^^` -> use pow and powi (^^ isn't lowered to pow, this is an open bug in D)
 - `sgn` -> `copysign`
-- instead of `std.math` use mir.internal.math if possible (aliases to LLVM internals)
+- instead of `std.math` use `mir.internal.math` if possible (aliases to LLVM internals)
 
 Data objects
 ------------
