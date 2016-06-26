@@ -17,11 +17,11 @@ APIs
 - use at least `scope` for function parameter (combine with `const` to `in`)
 - all non public code should be in internal
 
-std.math
+Math functions
 --------
 
-- no `^^` -> use pow (^^ isn't lowered to pow, this is an open bug in D)
-- `std.math.sgn` -> `std.math.copysign`
+- no `^^` -> use pow and powi (^^ isn't lowered to pow, this is an open bug in D)
+- `sgn` -> `copysign`
 - instead of `std.math` use mir.internal.math if possible (aliases to LLVM internals)
 
 Data objects
