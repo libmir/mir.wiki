@@ -6,7 +6,9 @@ General
 - no magic constants in code like `1e-6`
 - check for all types. `AliasSeq` can be used.
 - avoid unnecessary templates
-- if possible, replace `if` with `switch`
+- avoid use of Phobos (`std.traits` and `std.meta` are ok)
+- use fully qualified local imports (`std.algorithm.comparison : equal` instead of `std.algorithm: equal`)
+- follow the [D-Style](http://dlang.org/dstyle.html)
 
 APIs
 ----
@@ -16,6 +18,7 @@ APIs
 - provide `const` guarentees for parameters
 - use `scope` for function parameter where it can be used (combine with `const` to `in`)
 - all non public code for testing should be in internal
+- use local imports & avoid global imports (except for needed types for methods)
 
 Math functions
 --------
@@ -29,3 +32,9 @@ Data objects
 
 - order structs after types (bool and enums at bottom)
 - functions after `this` constructor
+
+Loops & data flow
+-----------------
+
+- infinite loops should use `for (;;)` instead of `while (true)`
+- if possible, replace `if` with `switch`
