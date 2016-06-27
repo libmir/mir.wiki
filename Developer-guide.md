@@ -38,3 +38,4 @@ Loops & data flow
 
 - infinite loops should use `for (;;)` instead of `while (true)`
 - if possible, replace `if` with `switch`
+- prefer `switch` with `default` over `final switch` (one jump less)
