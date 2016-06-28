@@ -15,7 +15,7 @@ y2 = slope * x + intercept
 
 where `intercept = slope  * (- _y) + _a`.
 
-Nota bene: If `y2` is written fully: `y2 = slope * x + slope * (- _y) + _a`, we see that the distributive law is used to transform from `y1`. In other `words` the multiplication occurs _before_ the addition in `y1`.
+Nota bene: If `y2` is written fully: `y2 = slope * x + slope * (- _y) + _a`, we see that the distributive law is used to transform from `y1`. In other words the multiplication occurs _before_ the addition in `y1`.
 
 Now let's see why `y1` is the better representation:
 
