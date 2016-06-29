@@ -33,3 +33,14 @@ S y2 = slope * x + intercept; // 0
 ```
 
 btw with `real` there's no difference ;-)
+
+
+Compile-time evaluation uses a different precision
+---------------------------------------------------
+
+```d
+real x = -1.0; // -0x1p+0
+enum x = -1.0; // -0x8p-3
+```
+
+Use `%a` (hexadecimal printing) to verify.
