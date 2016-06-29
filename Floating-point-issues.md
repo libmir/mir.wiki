@@ -173,3 +173,5 @@ hat.y -0.9000000000 (-0xe.666666666666666p-4)
 hat(p1) -0.0000000000 (-0x8p-70) //-0
 hat(p2) 0.1182672100 (0xf.23614391d021968p-7)
 ```
+
+There's also a similar `gist` about [CT and RT differences](https://gist.github.com/wilzbach/ddc216a90c7a86964c637d676f17a32c).
