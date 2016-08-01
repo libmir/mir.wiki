@@ -8,3 +8,5 @@ A list of weird issues with floating points
 - [std.math vs C](https://gist.github.com/wilzbach/ec7cc9464e4e8f97689637f23238d510)
 - [Linux vs. Windows](https://issues.dlang.org/show_bug.cgi?id=16344)
 
+See also the list of [[Numerical failures|Numerical-failures.md]]
+
