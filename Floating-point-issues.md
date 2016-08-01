@@ -17,7 +17,7 @@ More issues are explained below.
 Floating point math isn't distributive!
 ---------------------------------------
 
-(or why you _always_ should apply additions before multiplications)
+(or why you should _always_ apply additions before multiplications)
 
 Let's consider these two equivalent definitions to represent linear functions:
 
