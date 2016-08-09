@@ -11,6 +11,7 @@ List of weird issues with floating points
 - ["Same" function, different results](https://gist.github.com/wilzbach/f2e5fc48e76c92fef7eb4f8b55b80e4b)
 - [std.math vs C](https://gist.github.com/wilzbach/ec7cc9464e4e8f97689637f23238d510)
 - [Linux vs. Windows](https://issues.dlang.org/show_bug.cgi?id=16344)
+- [sin with different precision (+/- 0)](https://gist.github.com/wilzbach/3d27d06b55821aa9795deb15d4d47679)
 
 More issues are explained below.
 
