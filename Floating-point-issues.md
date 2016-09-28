@@ -18,8 +18,6 @@ More issues are explained below.
 Floating point math isn't distributive!
 ---------------------------------------
 
-(or why you should _always_ apply additions before multiplications)
-
 Let's consider these two equivalent definitions to represent linear functions:
 
 ```
