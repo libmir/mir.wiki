@@ -16,9 +16,9 @@ template transposed(Dimensions...)
 }
 ```
 ##### Solution
-`T[]` can be added to a template variadic name.
+`size_t[]` can be added to a template variadic name.
 ```d
-template transposed(size[] Dimensions...)
+template transposed(size_t[] Dimensions...)
     if (Dimensions.length)
 {
     Slice!(N, Range) transposed(size_t N, Range)(auto ref Slice!(N, Range) slice)
