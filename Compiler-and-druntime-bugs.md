@@ -6,25 +6,25 @@
 ##### Problem
 Most ndslice API accepts variadic list of integers.
 ```d
-size_t i;
-sizediff_t j;
-int k;
-uint p;
-
-// (1, 1U, 1UL, 1L) x
-// (2, 2U, 2UL, 2L) x
-// (3, 3U, 3UL, 3L) = 4 ^^ 3 = 64 identical variants
-auto cube = slice!double(1, 2, 3);
-
-// 64 identical variants with i, j, k, p
-auto v = cube[i, j, k];
+template transposed(Dimensions...)
+    if (Dimensions.length)
+{
+    Slice!(N, Range) transposed(size_t N, Range)(auto ref Slice!(N, Range) slice)
+    {
+        ...
+    }
+}
 ```
 ##### Solution
 `T[]` can be added to a template variadic name.
 ```d
-void foo(size_t[] Index...)(Indexes index)
+template transposed(size[] Dimensions...)
+    if (Dimensions.length)
 {
-    ...
+    Slice!(N, Range) transposed(size_t N, Range)(auto ref Slice!(N, Range) slice)
+    {
+        ...
+    }
 }
 ```
 
