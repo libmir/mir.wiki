@@ -1,5 +1,25 @@
 ### Better C
 (TODO)
+### DIPs
+#### Mir DIP 1 Variadic template parameters with the same time.
+
+##### Problem
+Most ndslice API accepts variadic list of integers.
+```d
+size_t i;
+sizediff_t j;
+int k;
+uint p;
+
+// (1, 1U, 1UL, 1L) x
+// (2, 2U, 2UL, 2L) x
+// (3, 3U, 3UL, 3L) = 4 ^^ 3 = 64 identical variants
+auto cube = slice!double1(1, 2, 3);
+
+// 64 identical variants with i, j, k, p
+auto v = cube[i, j, k];
+```
+
 ### Phobos bugs (std.math, std.complex, std.numeric and others)
 (TODO)
 ### DMD FE floating point bugs
