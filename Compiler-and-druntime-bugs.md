@@ -20,9 +20,11 @@ auto cube = slice!double1(1, 2, 3);
 auto v = cube[i, j, k];
 ```
 ##### Solution
+`T[]` can be added to a template variadic name.
 ```d
-void foo(size_t Index...)(Indexes index)
+void foo(size_t[] Index...)(Indexes index)
 {
+    ...
 }
 ```
 
