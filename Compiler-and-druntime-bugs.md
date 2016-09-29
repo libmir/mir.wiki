@@ -19,6 +19,12 @@ auto cube = slice!double1(1, 2, 3);
 // 64 identical variants with i, j, k, p
 auto v = cube[i, j, k];
 ```
+##### Solution
+```d
+void foo(size_t Index...)(Indexes index)
+{
+}
+```
 
 ### Phobos bugs (std.math, std.complex, std.numeric and others)
 (TODO)
