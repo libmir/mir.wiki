@@ -1,33 +1,5 @@
 ### Better C
 (TODO)
-### DIPs
-#### Mir DIP 1 Variadic template parameters with the same time.
-
-##### Problem
-Most ndslice API accepts variadic list of integers.
-```d
-template transposed(Dimensions...)
-    if (Dimensions.length)
-{
-    Slice!(N, Range) transposed(size_t N, Range)(auto ref Slice!(N, Range) slice)
-    {
-        ...
-    }
-}
-```
-##### Solution
-`size_t[]` can be added to a template variadic name.
-```d
-template transposed(size_t[] Dimensions...)
-    if (Dimensions.length)
-{
-    Slice!(N, Range) transposed(size_t N, Range)(auto ref Slice!(N, Range) slice)
-    {
-        ...
-    }
-}
-```
-
 ### Phobos bugs (std.math, std.complex, std.numeric and others)
 (TODO)
 ### DMD FE floating point bugs
